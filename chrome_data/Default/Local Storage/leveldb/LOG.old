@@ -1,0 +1,6 @@
+2026/04/02-12:56:07.239 25cc Reusing MANIFEST c:\Users\abc10\Desktop\تجربه\chrome_data\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/02-12:56:07.243 25cc Recovering log #37
+2026/04/02-12:56:07.245 25cc Reusing old log c:\Users\abc10\Desktop\تجربه\chrome_data\Default\Local Storage\leveldb/000037.log 
+2026/04/02-13:02:15.530 1c30 Level-0 table #40: started
+2026/04/02-13:02:15.538 1c30 Level-0 table #40: 18263 bytes OK
+2026/04/02-13:02:15.539 1c30 Delete type=0 #37
